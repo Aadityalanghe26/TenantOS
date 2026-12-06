@@ -1,5 +1,5 @@
 
-import { useTenant } from "../context/TenantContext";
+import { useTenant } from "../hooks/useTenant";
 
 function TenantStatus() {
   const { loading, error } = useTenant();
@@ -27,3 +27,4 @@ function TenantStatus() {
 }
 
 export default TenantStatus;
+

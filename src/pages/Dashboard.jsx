@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 
 import "../styles/Dashboard.css";
-import { useTenant } from "../context/TenantContext";
+import { useTenant } from "../hooks/useTenant";
 
 
 function Dashboard() {
@@ -173,3 +173,4 @@ function Dashboard() {
 }
 
 export default Dashboard;
+

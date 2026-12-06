@@ -2,7 +2,7 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { Eye, EyeOff, Building2 } from "lucide-react";
-import { useTenant } from "../context/TenantContext";
+import { useTenant } from "../hooks/useTenant";
 import "../styles/Login.css";
 
 function Login() {
@@ -122,3 +122,4 @@ function Login() {
 }
 
 export default Login;
+

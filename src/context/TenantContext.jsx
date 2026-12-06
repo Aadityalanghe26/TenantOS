@@ -1,9 +1,10 @@
-
-import { createContext, useContext, useEffect, useState } from "react";
+import { createContext, useEffect, useState } from "react";
 import getTenantHostname from "../utils/getTenantHostname";
 import { resolveTenant } from "../services/tenantService";
 
 const TenantContext = createContext(null);
+
+export default TenantContext;
 
 export function TenantProvider({ children }) {
   const [tenant, setTenant] = useState(null);
@@ -47,8 +48,4 @@ export function TenantProvider({ children }) {
       {children}
     </TenantContext.Provider>
   );
-}
-
-export function useTenant() {
-  return useContext(TenantContext);
 }
